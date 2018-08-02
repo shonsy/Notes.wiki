@@ -1,0 +1,1 @@
+### [Solving a quadratic program](https://cvxopt.org/examples/tutorial/qp.html)
